@@ -204,3 +204,40 @@ def occlusion(face_rgb):
         "rim_edge": round(rim_edge, 3),
         "forehead_skin": round(forehead_skin, 3),
     }
+
+
+def glasses_from_landmarks(rgb, pts):
+    """Lebih tepat: guna titik MediaPipe (0-1) untuk letak kawasan mata/batang hidung.
+    Pulang (glasses: bool, info: dict)."""
+    H, W = rgb.shape[:2]
+    P = lambda i: np.array([pts[i][0] * W, pts[i][1] * H])
+    try:
+        li, ri, lo, ro = P(133), P(362), P(33), P(263)
+        b1, b2 = P(168), P(6)
+    except Exception:
+        return False, {}
+    ed = float(np.linalg.norm(ri - li)) or 1.0
+    gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
+    edges = cv2.Canny(cv2.GaussianBlur(gray, (3, 3), 0), 50, 130) > 0
+    gy = np.abs(cv2.Sobel(gray.astype(np.float32), cv2.CV_32F, 0, 1, ksize=3))
+    gx = np.abs(cv2.Sobel(gray.astype(np.float32), cv2.CV_32F, 1, 0, ksize=3))
+
+    def region(cx, cy, hw, hh):
+        x0, x1 = int(max(0, cx - hw)), int(min(W, cx + hw))
+        y0, y1 = int(max(0, cy - hh)), int(min(H, cy + hh))
+        if x1 - x0 < 3 or y1 - y0 < 3:
+            return None
+        return slice(y0, y1), slice(x0, x1)
+
+    mid = (b1 + b2) / 2
+    br = region(mid[0], mid[1], 0.16 * ed, 0.14 * ed)
+    bridge = float(edges[br].mean()) if br else 0.0
+    # sisi luar mata (bingkai / tangkai cermin mata): garisan mendatar kuat
+    outer = []
+    for corner, sign in ((lo, -1), (ro, 1)):
+        rg = region(corner[0] + sign * 0.28 * ed, corner[1], 0.16 * ed, 0.18 * ed)
+        if rg:
+            outer.append(float(((gy[rg] > 55) & (gy[rg] > gx[rg])).mean()))
+    outer_min = min(outer) if len(outer) == 2 else 0.0
+    glasses = bridge >= 0.07 or outer_min >= 0.12
+    return bool(glasses), {"bridge_edge": round(bridge, 3), "outer_edge": round(outer_min, 3)}
