@@ -1,0 +1,4515 @@
+[
+  {
+    "id": 1,
+    "name": "Foaming Facial Cleanser",
+    "brand": "CeraVe",
+    "category": "cleanser",
+    "price_myr": 45,
+    "suitable_skin_types": [
+      "oily",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "blackheads",
+      "pores"
+    ],
+    "key_ingredients": [
+      "ceramides",
+      "niacinamide"
+    ],
+    "functional_tags": [
+      "emollient",
+      "anti-inflammatory",
+      "brightening",
+      "oil-control",
+      "non-comedogenic"
+    ],
+    "description": "Foaming cleanser for oily skin. Helps control sebum without leaving skin tight."
+  },
+  {
+    "id": 2,
+    "name": "Hydrating Facial Cleanser",
+    "brand": "CeraVe",
+    "category": "cleanser",
+    "price_myr": 45,
+    "suitable_skin_types": [
+      "dry",
+      "normal"
+    ],
+    "suitable_conditions": [
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "ceramides",
+      "hyaluronic acid"
+    ],
+    "functional_tags": [
+      "humectant",
+      "emollient"
+    ],
+    "description": "Gentle cleanser that won't strip your skin's natural moisture. Great for dry skin."
+  },
+  {
+    "id": 3,
+    "name": "Niacinamide 10% + Zinc 1%",
+    "brand": "The Ordinary",
+    "category": "serum",
+    "price_myr": 35,
+    "suitable_skin_types": [
+      "oily",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "blackheads",
+      "pores"
+    ],
+    "key_ingredients": [
+      "niacinamide",
+      "zinc"
+    ],
+    "functional_tags": [
+      "anti-inflammatory",
+      "brightening",
+      "oil-control",
+      "anti-acne",
+      "pore-minimizing"
+    ],
+    "description": "Helps control excess oil and visibly minimise enlarged pores."
+  },
+  {
+    "id": 4,
+    "name": "Hyaluronic Acid 2% + B5",
+    "brand": "The Ordinary",
+    "category": "serum",
+    "price_myr": 32,
+    "suitable_skin_types": [
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "hyaluronic acid",
+      "vitamin b5"
+    ],
+    "functional_tags": [
+      "humectant"
+    ],
+    "description": "Hydrating serum that draws water into the skin and softens the look of fine lines."
+  },
+  {
+    "id": 5,
+    "name": "Salicylic Acid 2% Solution",
+    "brand": "The Ordinary",
+    "category": "treatment",
+    "price_myr": 30,
+    "suitable_skin_types": [
+      "oily",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "blackheads",
+      "pores"
+    ],
+    "key_ingredients": [
+      "salicylic acid"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "anti-acne",
+      "pore-minimizing"
+    ],
+    "description": "BHA exfoliant that clears out pores. Great for acne and blackheads."
+  },
+  {
+    "id": 6,
+    "name": "Alpha Arbutin 2% + HA",
+    "brand": "The Ordinary",
+    "category": "serum",
+    "price_myr": 32,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "alpha arbutin",
+      "hyaluronic acid"
+    ],
+    "functional_tags": [
+      "humectant",
+      "brightening"
+    ],
+    "description": "Gradually fades the look of acne marks and dark spots."
+  },
+  {
+    "id": 7,
+    "name": "Retinol 0.5% in Squalane",
+    "brand": "The Ordinary",
+    "category": "treatment",
+    "price_myr": 38,
+    "suitable_skin_types": [
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "wrinkles",
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "retinol",
+      "squalane"
+    ],
+    "functional_tags": [
+      "emollient",
+      "retinoid",
+      "anti-aging",
+      "cell-turnover"
+    ],
+    "description": "Retinol to reduce fine lines and boost skin cell turnover."
+  },
+  {
+    "id": 8,
+    "name": "Daily Moisturizing Lotion",
+    "brand": "Cetaphil",
+    "category": "moisturizer",
+    "price_myr": 40,
+    "suitable_skin_types": [
+      "dry",
+      "normal"
+    ],
+    "suitable_conditions": [
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "glycerin",
+      "panthenol"
+    ],
+    "functional_tags": [
+      "humectant",
+      "emollient",
+      "anti-inflammatory"
+    ],
+    "description": "Lightweight everyday moisturiser, suitable for dry and sensitive skin."
+  },
+  {
+    "id": 9,
+    "name": "Oil Control Moisturizer",
+    "brand": "Simple",
+    "category": "moisturizer",
+    "price_myr": 28,
+    "suitable_skin_types": [
+      "oily",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "pores"
+    ],
+    "key_ingredients": [
+      "vitamin b5",
+      "vitamin e"
+    ],
+    "functional_tags": [
+      "humectant",
+      "antioxidant",
+      "oil-control",
+      "non-comedogenic"
+    ],
+    "description": "Oil-free moisturiser that won't clog your pores."
+  },
+  {
+    "id": 10,
+    "name": "Anthelios Sunscreen SPF50",
+    "brand": "La Roche-Posay",
+    "category": "sunscreen",
+    "price_myr": 65,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots",
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "mexoryl",
+      "niacinamide"
+    ],
+    "functional_tags": [
+      "anti-inflammatory",
+      "brightening",
+      "sun-protection"
+    ],
+    "description": "Daily sunscreen essential to stop dark spots from getting worse and prevent early ageing."
+  },
+  {
+    "id": 11,
+    "name": "Effaclar Duo+",
+    "brand": "La Roche-Posay",
+    "category": "treatment",
+    "price_myr": 70,
+    "suitable_skin_types": [
+      "oily",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "blackheads",
+      "pores"
+    ],
+    "key_ingredients": [
+      "niacinamide",
+      "salicylic acid",
+      "piroctone olamine"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "anti-inflammatory",
+      "brightening",
+      "anti-acne",
+      "oil-control"
+    ],
+    "description": "Targeted treatment for active breakouts and post-acne marks."
+  },
+  {
+    "id": 12,
+    "name": "UV Aqua Rich Watery Essence SPF50+",
+    "brand": "Biore",
+    "category": "sunscreen",
+    "price_myr": 55,
+    "suitable_skin_types": [
+      "oily",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "niacinamide"
+    ],
+    "functional_tags": [
+      "anti-inflammatory",
+      "brightening",
+      "sun-protection",
+      "oil-control"
+    ],
+    "description": "Lightweight, non-sticky sunscreen that suits oily, acne-prone skin."
+  },
+  {
+    "id": 13,
+    "name": "AHA/BHA/PHA Exfoliating Cleanser",
+    "brand": "Some By Mi",
+    "category": "cleanser",
+    "price_myr": 42,
+    "suitable_skin_types": [
+      "oily",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "blackheads",
+      "pores"
+    ],
+    "key_ingredients": [
+      "tea tree",
+      "aha",
+      "bha"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "anti-inflammatory",
+      "anti-acne"
+    ],
+    "description": "Exfoliating cleanser for problem skin. Helps reduce blackheads."
+  },
+  {
+    "id": 14,
+    "name": "Snail Mucin 96% Repair Serum",
+    "brand": "COSRX",
+    "category": "serum",
+    "price_myr": 48,
+    "suitable_skin_types": [
+      "dry",
+      "normal",
+      "sensitive"
+    ],
+    "suitable_conditions": [
+      "dark spots",
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "snail secretion filtrate"
+    ],
+    "functional_tags": [
+      "humectant",
+      "healing"
+    ],
+    "description": "Hydrating serum that supports skin repair and recovery."
+  },
+  {
+    "id": 15,
+    "name": "Pore Minimizing Toner",
+    "brand": "COSRX",
+    "category": "toner",
+    "price_myr": 40,
+    "suitable_skin_types": [
+      "oily",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "pores",
+      "blackheads"
+    ],
+    "key_ingredients": [
+      "bha",
+      "witch hazel"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "anti-inflammatory",
+      "pore-minimizing"
+    ],
+    "description": "Toner that helps minimise pores and control excess oil."
+  },
+  {
+    "id": 16,
+    "name": "Ultra Facial Cream",
+    "brand": "Kiehl's",
+    "category": "moisturizer",
+    "price_myr": 120,
+    "suitable_skin_types": [
+      "dry",
+      "normal"
+    ],
+    "suitable_conditions": [
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "squalane",
+      "glycerin"
+    ],
+    "functional_tags": [
+      "humectant",
+      "emollient"
+    ],
+    "description": "Rich moisturiser for dry skin with all-day hydration."
+  },
+  {
+    "id": 17,
+    "name": "Micellar Water",
+    "brand": "Garnier",
+    "category": "cleanser",
+    "price_myr": 20,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [],
+    "key_ingredients": [
+      "glycerin"
+    ],
+    "functional_tags": [
+      "humectant",
+      "gentle-cleansing"
+    ],
+    "description": "Gentle cleanser for all skin types that avoids over-irritation."
+  },
+  {
+    "id": 18,
+    "name": "Centella Asiatica Soothing Gel",
+    "brand": "Some By Mi",
+    "category": "moisturizer",
+    "price_myr": 35,
+    "suitable_skin_types": [
+      "oily",
+      "combination",
+      "sensitive"
+    ],
+    "suitable_conditions": [
+      "acne"
+    ],
+    "key_ingredients": [
+      "centella asiatica"
+    ],
+    "functional_tags": [
+      "anti-inflammatory",
+      "soothing"
+    ],
+    "description": "Soothing gel for acne-prone and easily inflamed skin."
+  },
+  {
+    "id": 19,
+    "name": "Vitamin C Brightening Serum",
+    "brand": "Garnier",
+    "category": "serum",
+    "price_myr": 45,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "vitamin c"
+    ],
+    "functional_tags": [
+      "antioxidant",
+      "brightening"
+    ],
+    "description": "Vitamin C serum to brighten marks and even out uneven skin tone."
+  },
+  {
+    "id": 20,
+    "name": "Anti-Wrinkle Retinol Night Cream",
+    "brand": "Olay",
+    "category": "moisturizer",
+    "price_myr": 55,
+    "suitable_skin_types": [
+      "normal",
+      "dry"
+    ],
+    "suitable_conditions": [
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "retinol",
+      "niacinamide"
+    ],
+    "functional_tags": [
+      "anti-inflammatory",
+      "brightening",
+      "retinoid",
+      "anti-aging"
+    ],
+    "description": "Night cream to help reduce fine lines and signs of ageing."
+  },
+  {
+    "id": 21,
+    "name": "Niacinamide Soothing Cream Cleanser",
+    "brand": "Cosmoderm",
+    "category": "cleanser",
+    "price_myr": 28,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "blackheads",
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "niacinamide",
+      "salicylic acid"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "anti-inflammatory",
+      "brightening"
+    ],
+    "other_concerns": [],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with niacinamide, salicylic acid. Targets: acne & pimples, blackheads & whiteheads, dark spots & acne marks.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "COS-CL-001"
+  },
+  {
+    "id": 22,
+    "name": "Hyaluronic Acid Hydrating Gentle Cleanser",
+    "brand": "Cosmoderm",
+    "category": "cleanser",
+    "price_myr": 28,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [],
+    "key_ingredients": [
+      "sodium hyaluronate",
+      "hyaluronic acid",
+      "panthenol",
+      "sodium pca",
+      "glycerin",
+      "salicylic acid"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "humectant",
+      "anti-inflammatory"
+    ],
+    "other_concerns": [
+      "Dry & Dehydrated Skin"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Cleanser with sodium hyaluronate, panthenol, sodium pca. Targets: dry & dehydrated skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "COS-CL-002"
+  },
+  {
+    "id": 23,
+    "name": "Tea Tree Oil: Oil Control Facial Cleanser",
+    "brand": "Cosmoderm",
+    "category": "cleanser",
+    "price_myr": 28,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "blackheads",
+      "pores"
+    ],
+    "key_ingredients": [
+      "tea tree oil",
+      "tea tree",
+      "glycerin"
+    ],
+    "functional_tags": [
+      "humectant",
+      "anti-inflammatory"
+    ],
+    "other_concerns": [],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with tea tree oil, glycerin. Targets: acne & pimples, blackheads & whiteheads, large / visible pores.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "COS-CL-003"
+  },
+  {
+    "id": 24,
+    "name": "Tea Tree Oil Whipped Cream Cleanser",
+    "brand": "Cosmoderm",
+    "category": "cleanser",
+    "price_myr": 28,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "blackheads"
+    ],
+    "key_ingredients": [
+      "tea tree oil",
+      "tea tree",
+      "salicylic acid"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "anti-inflammatory"
+    ],
+    "other_concerns": [
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Cleanser with tea tree oil, salicylic acid. Targets: acne & pimples, blackheads & whiteheads, rough / uneven skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "COS-CL-004"
+  },
+  {
+    "id": 25,
+    "name": "Vitamin E Facial Cleansing Foam",
+    "brand": "Cosmoderm",
+    "category": "cleanser",
+    "price_myr": 28,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "dry"
+    ],
+    "suitable_conditions": [],
+    "key_ingredients": [
+      "vitamin e"
+    ],
+    "functional_tags": [
+      "antioxidant"
+    ],
+    "other_concerns": [
+      "Dry & Dehydrated Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with vitamin e. Targets: dry & dehydrated skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "COS-CL-005"
+  },
+  {
+    "id": 26,
+    "name": "Luminous A Creamy Liquid Cleansing Gel",
+    "brand": "Cosmoderm",
+    "category": "cleanser",
+    "price_myr": 28,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "wrinkles",
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "vitamin a palmitate",
+      "glycerin"
+    ],
+    "functional_tags": [
+      "humectant",
+      "retinoid"
+    ],
+    "other_concerns": [
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with vitamin a palmitate, glycerin. Targets: fine lines & wrinkles, dark spots & acne marks, rough / uneven skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "COS-CL-006"
+  },
+  {
+    "id": 27,
+    "name": "Luminous A Renewing Cleansing Foam",
+    "brand": "Cosmoderm",
+    "category": "cleanser",
+    "price_myr": 28,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "vitamin a palmitate",
+      "salicylic acid",
+      "glycerin",
+      "trehalose"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "humectant",
+      "retinoid"
+    ],
+    "other_concerns": [
+      "Rough / Uneven Skin",
+      "Dull Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with vitamin a palmitate, salicylic acid, glycerin. Targets: fine lines & wrinkles, rough / uneven skin, dull skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "COS-CL-007"
+  },
+  {
+    "id": 28,
+    "name": "Niacinamide Calming Toning Water",
+    "brand": "Cosmoderm",
+    "category": "toner",
+    "price_myr": 32,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "blackheads",
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "niacinamide",
+      "salicylic acid",
+      "panthenol",
+      "peppermint oil"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "humectant",
+      "anti-inflammatory",
+      "brightening"
+    ],
+    "other_concerns": [],
+    "fragrance_free": false,
+    "alcohol_free": false,
+    "description": "Toner with niacinamide, salicylic acid, panthenol. Targets: acne & pimples, blackheads & whiteheads, dark spots & acne marks.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "COS-T-001"
+  },
+  {
+    "id": 29,
+    "name": "Vitamin E Refining Toning Lotion",
+    "brand": "Cosmoderm",
+    "category": "toner",
+    "price_myr": 32,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots",
+      "pores"
+    ],
+    "key_ingredients": [
+      "witch hazel",
+      "lactic acid",
+      "licorice root extract",
+      "allantoin",
+      "ceramide 3"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "emollient",
+      "anti-inflammatory",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Toner with witch hazel, lactic acid, licorice root extract. Targets: dark spots & acne marks, rough / uneven skin, large / visible pores.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "COS-T-002"
+  },
+  {
+    "id": 30,
+    "name": "Tea Tree Oil Clarifying Face Toner",
+    "brand": "Cosmoderm",
+    "category": "toner",
+    "price_myr": 32,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "pores",
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "salicylic acid",
+      "tea tree oil",
+      "tea tree",
+      "aloe vera",
+      "glycerin"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "humectant",
+      "anti-inflammatory"
+    ],
+    "other_concerns": [],
+    "fragrance_free": true,
+    "alcohol_free": false,
+    "description": "Toner with salicylic acid, tea tree oil, aloe vera. Targets: acne & pimples, large / visible pores, dark spots & acne marks.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "COS-T-003"
+  },
+  {
+    "id": 31,
+    "name": "Niacinamide 10% Salicylic Acid 1% 28 Days Boosting Serum",
+    "brand": "Cosmoderm",
+    "category": "serum",
+    "price_myr": 45,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "blackheads",
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "niacinamide",
+      "salicylic acid",
+      "panthenol",
+      "peppermint oil"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "humectant",
+      "anti-inflammatory",
+      "brightening"
+    ],
+    "other_concerns": [],
+    "fragrance_free": false,
+    "alcohol_free": false,
+    "description": "Serum with niacinamide, salicylic acid, panthenol. Targets: acne & pimples, blackheads & whiteheads, dark spots & acne marks.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "COS-S-001"
+  },
+  {
+    "id": 32,
+    "name": "Tea Tree Oil Refining Oil Control Serum",
+    "brand": "Cosmoderm",
+    "category": "serum",
+    "price_myr": 45,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "blackheads",
+      "pores"
+    ],
+    "key_ingredients": [
+      "salicylic acid",
+      "tea tree oil",
+      "tea tree",
+      "panthenol",
+      "lactic acid"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "humectant",
+      "anti-inflammatory"
+    ],
+    "other_concerns": [],
+    "fragrance_free": true,
+    "alcohol_free": false,
+    "description": "Serum with salicylic acid, tea tree oil, panthenol. Targets: acne & pimples, blackheads & whiteheads, large / visible pores.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "COS-S-002"
+  },
+  {
+    "id": 33,
+    "name": "Glow-C 10% Super Boosting Serum",
+    "brand": "Cosmoderm",
+    "category": "serum",
+    "price_myr": 45,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots",
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "ethyl ascorbic acid",
+      "vitamin c",
+      "panthenol",
+      "lactic acid",
+      "biosaccharide gum-1"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "humectant",
+      "anti-inflammatory",
+      "antioxidant",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Serum with ethyl ascorbic acid, panthenol, lactic acid. Targets: dark spots & acne marks, dull skin, fine lines & wrinkles.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "COS-S-003"
+  },
+  {
+    "id": 34,
+    "name": "Vitamin E Moist-Perfecting Serum",
+    "brand": "Cosmoderm",
+    "category": "serum",
+    "price_myr": 45,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "dry"
+    ],
+    "suitable_conditions": [
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "vitamin e",
+      "ceramide 3",
+      "squalane",
+      "coenzyme q10"
+    ],
+    "functional_tags": [
+      "emollient",
+      "antioxidant"
+    ],
+    "other_concerns": [
+      "Dry & Dehydrated Skin",
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Serum with vitamin e, ceramide 3, squalane. Targets: dry & dehydrated skin, rough / uneven skin, fine lines & wrinkles.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "COS-S-004"
+  },
+  {
+    "id": 35,
+    "name": "Essential Hydrating Serum",
+    "brand": "Cosmoderm",
+    "category": "serum",
+    "price_myr": 45,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [],
+    "key_ingredients": [
+      "sodium hyaluronate",
+      "hyaluronic acid",
+      "sodium pca",
+      "panthenol",
+      "glycerin",
+      "amino acids"
+    ],
+    "functional_tags": [
+      "humectant",
+      "anti-inflammatory"
+    ],
+    "other_concerns": [
+      "Dry & Dehydrated Skin",
+      "Rough / Uneven Skin",
+      "Redness & Irritation"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Serum with sodium hyaluronate, sodium pca, panthenol. Targets: dry & dehydrated skin, rough / uneven skin, redness & irritation.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "COS-S-005"
+  },
+  {
+    "id": 36,
+    "name": "Luminous A Reverse Aging Elixir",
+    "brand": "Cosmoderm",
+    "category": "serum",
+    "price_myr": 45,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "wrinkles",
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "niacinamide",
+      "tocopheryl acetate",
+      "vitamin e"
+    ],
+    "functional_tags": [
+      "anti-inflammatory",
+      "antioxidant",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Serum with niacinamide, tocopheryl acetate, vitamin e. Targets: fine lines & wrinkles, dark spots & acne marks, rough / uneven skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "COS-S-006"
+  },
+  {
+    "id": 37,
+    "name": "Perfect White Light Foam Brightening Cleanser",
+    "brand": "Safi",
+    "category": "cleanser",
+    "price_myr": 16,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "ascorbyl tetraisopalmitate",
+      "vitamin c",
+      "4-butylresorcinol",
+      "borago officinalis seed oil"
+    ],
+    "functional_tags": [
+      "emollient",
+      "antioxidant",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin",
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with ascorbyl tetraisopalmitate, 4-butylresorcinol, borago officinalis seed oil. Targets: dark spots & acne marks, dull skin, rough / uneven skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SAF-CL-001"
+  },
+  {
+    "id": 38,
+    "name": "Perfect White 3X Brightening Whipped Foam Cleanser",
+    "brand": "Safi",
+    "category": "cleanser",
+    "price_myr": 16,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "kakadu plum",
+      "niacinamide",
+      "glycolic acid",
+      "4-butylresorcinol"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "anti-inflammatory",
+      "antioxidant",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin",
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with kakadu plum, niacinamide, glycolic acid. Targets: dark spots & acne marks, dull skin, rough / uneven skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SAF-CL-002"
+  },
+  {
+    "id": 39,
+    "name": "Perfect White 3X Serum Infused Gentle Cleanser",
+    "brand": "Safi",
+    "category": "cleanser",
+    "price_myr": 16,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "dry",
+      "normal"
+    ],
+    "suitable_conditions": [
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "glycerin",
+      "kakadu plum",
+      "4-butylresorcinol",
+      "borago officinalis seed oil"
+    ],
+    "functional_tags": [
+      "humectant",
+      "emollient",
+      "antioxidant",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dry & Dehydrated Skin",
+      "Dull Skin"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Cleanser with glycerin, kakadu plum, 4-butylresorcinol. Targets: dry & dehydrated skin, dark spots & acne marks, dull skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SAF-CL-003"
+  },
+  {
+    "id": 40,
+    "name": "Perfect White 3X Brightening 2 in 1 Cleanser",
+    "brand": "Safi",
+    "category": "cleanser",
+    "price_myr": 16,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots",
+      "pores"
+    ],
+    "key_ingredients": [
+      "kakadu plum",
+      "4-butylresorcinol",
+      "vitamin e",
+      "habbatus sauda"
+    ],
+    "functional_tags": [
+      "antioxidant",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with kakadu plum, 4-butylresorcinol, vitamin e. Targets: dark spots & acne marks, dull skin, large / visible pores.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SAF-CL-004"
+  },
+  {
+    "id": 41,
+    "name": "Naturals Anti-Acne Facial Cleanser",
+    "brand": "Safi",
+    "category": "cleanser",
+    "price_myr": 16,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne"
+    ],
+    "key_ingredients": [
+      "sea cucumber (sari gamat) extract",
+      "triclosan",
+      "glycerin"
+    ],
+    "functional_tags": [
+      "humectant"
+    ],
+    "other_concerns": [],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with sea cucumber (sari gamat) extract, triclosan, glycerin. Targets: acne & pimples.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SAF-CL-005"
+  },
+  {
+    "id": 42,
+    "name": "Naturals Refreshing & Pore Tightening Facial Cleanser",
+    "brand": "Safi",
+    "category": "cleanser",
+    "price_myr": 16,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "pores"
+    ],
+    "key_ingredients": [
+      "cucumber extract",
+      "habbatus sauda",
+      "glycerin"
+    ],
+    "functional_tags": [
+      "humectant",
+      "anti-inflammatory"
+    ],
+    "other_concerns": [
+      "Dry & Dehydrated Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with cucumber extract, habbatus sauda, glycerin. Targets: large / visible pores, dry & dehydrated skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SAF-CL-006"
+  },
+  {
+    "id": 43,
+    "name": "Naturals Brightening & Glowing Facial Cleanser",
+    "brand": "Safi",
+    "category": "cleanser",
+    "price_myr": 16,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "mangosteen extract",
+      "habbatus sauda",
+      "glycerin",
+      "avocado oil"
+    ],
+    "functional_tags": [
+      "humectant",
+      "emollient",
+      "antioxidant"
+    ],
+    "other_concerns": [
+      "Dull Skin",
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with mangosteen extract, habbatus sauda, glycerin. Targets: dark spots & acne marks, dull skin, rough / uneven skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SAF-CL-007"
+  },
+  {
+    "id": 44,
+    "name": "Naturals Strawberry Lemon Cleanser",
+    "brand": "Safi",
+    "category": "cleanser",
+    "price_myr": 16,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "strawberry extract",
+      "lemon extract",
+      "habbatus sauda",
+      "lactic acid",
+      "vitamin c"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "antioxidant",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with strawberry extract, lemon extract, habbatus sauda. Targets: acne & pimples, dull skin, dark spots & acne marks.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SAF-CL-008"
+  },
+  {
+    "id": 45,
+    "name": "Naturals Blueberry Watermelon Cleanser",
+    "brand": "Safi",
+    "category": "cleanser",
+    "price_myr": 16,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "pores"
+    ],
+    "key_ingredients": [
+      "blueberry extract",
+      "watermelon extract",
+      "habbatus sauda",
+      "panthenol",
+      "allantoin"
+    ],
+    "functional_tags": [
+      "humectant",
+      "anti-inflammatory",
+      "antioxidant"
+    ],
+    "other_concerns": [
+      "Dull Skin",
+      "Dry & Dehydrated Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with blueberry extract, watermelon extract, habbatus sauda. Targets: dull skin, dry & dehydrated skin, large / visible pores.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SAF-CL-009"
+  },
+  {
+    "id": 46,
+    "name": "Youth Gold Lifting 24K Serum Cleanser",
+    "brand": "Safi",
+    "category": "cleanser",
+    "price_myr": 16,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "hyaluronic acid",
+      "24k gold",
+      "collagen peptide",
+      "curcumin complex",
+      "glutathione"
+    ],
+    "functional_tags": [
+      "humectant",
+      "anti-inflammatory",
+      "antioxidant",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dry & Dehydrated Skin",
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with hyaluronic acid, 24k gold, collagen peptide. Targets: dry & dehydrated skin, fine lines & wrinkles, rough / uneven skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SAF-CL-010"
+  },
+  {
+    "id": 47,
+    "name": "Youth Gold Lifting Brightening Foam Cleanser",
+    "brand": "Safi",
+    "category": "cleanser",
+    "price_myr": 16,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "niacinamide",
+      "panthenol",
+      "vitamin e",
+      "vitamin c",
+      "glutathione",
+      "colloidal gold"
+    ],
+    "functional_tags": [
+      "humectant",
+      "anti-inflammatory",
+      "antioxidant",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin",
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with niacinamide, panthenol, vitamin e. Targets: dull skin, fine lines & wrinkles, rough / uneven skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SAF-CL-011"
+  },
+  {
+    "id": 48,
+    "name": "Youth Gold Milk Gel Cleanser",
+    "brand": "Safi",
+    "category": "cleanser",
+    "price_myr": 16,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "niacinamide",
+      "panthenol",
+      "vitamin e",
+      "vitamin c",
+      "glutathione",
+      "colloidal gold"
+    ],
+    "functional_tags": [
+      "humectant",
+      "anti-inflammatory",
+      "antioxidant",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin",
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with niacinamide, panthenol, vitamin e. Targets: dull skin, fine lines & wrinkles, rough / uneven skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SAF-CL-012"
+  },
+  {
+    "id": 49,
+    "name": "Perfect White 3X Brightening Toner: Smoothen Skin & Anti Dark Spot",
+    "brand": "Safi",
+    "category": "toner",
+    "price_myr": 20,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots",
+      "pores"
+    ],
+    "key_ingredients": [
+      "kakadu plum",
+      "nano biowhite",
+      "4-butylresorcinol",
+      "hyaluronic acid",
+      "habbatus sauda"
+    ],
+    "functional_tags": [
+      "humectant",
+      "antioxidant",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Toner with kakadu plum, nano biowhite, 4-butylresorcinol. Targets: dark spots & acne marks, dull skin, large / visible pores.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SAF-T-001"
+  },
+  {
+    "id": 50,
+    "name": "Youth Gold Lifting Toner",
+    "brand": "Safi",
+    "category": "toner",
+    "price_myr": 20,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "wrinkles",
+      "pores"
+    ],
+    "key_ingredients": [
+      "golden c",
+      "nano 24k gold",
+      "rose essence",
+      "licorice extract",
+      "peptides"
+    ],
+    "functional_tags": [
+      "anti-inflammatory",
+      "antioxidant",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Redness & Irritation"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Toner with golden c, nano 24k gold, rose essence. Targets: fine lines & wrinkles, large / visible pores, redness & irritation.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SAF-T-002"
+  },
+  {
+    "id": 51,
+    "name": "Sensitive Probiotics & Niacinamide Toner",
+    "brand": "Safi",
+    "category": "toner",
+    "price_myr": 20,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "dry",
+      "normal"
+    ],
+    "suitable_conditions": [
+      "pores"
+    ],
+    "key_ingredients": [
+      "probiotics",
+      "niacinamide",
+      "organic aloe vera",
+      "hyaluronic acid",
+      "vitamin e"
+    ],
+    "functional_tags": [
+      "humectant",
+      "anti-inflammatory",
+      "antioxidant",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Redness & Irritation",
+      "Dry & Dehydrated Skin"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Toner with probiotics, niacinamide, organic aloe vera. Targets: redness & irritation, dry & dehydrated skin, large / visible pores.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SAF-T-003"
+  },
+  {
+    "id": 52,
+    "name": "Dermasafe Cica & Ceramide Essence Toner",
+    "brand": "Safi",
+    "category": "toner",
+    "price_myr": 20,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "dry",
+      "normal"
+    ],
+    "suitable_conditions": [],
+    "key_ingredients": [
+      "triple cica",
+      "ceramide 3",
+      "panthenol",
+      "hyaluronic acid",
+      "chamomile",
+      "prebiotic"
+    ],
+    "functional_tags": [
+      "humectant",
+      "emollient",
+      "anti-inflammatory"
+    ],
+    "other_concerns": [
+      "Redness & Irritation",
+      "Dry & Dehydrated Skin",
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Toner with triple cica, ceramide 3, panthenol. Targets: redness & irritation, dry & dehydrated skin, rough / uneven skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SAF-T-004"
+  },
+  {
+    "id": 53,
+    "name": "Perfect White 3X Brightening Hyaluron Serum",
+    "brand": "Safi",
+    "category": "serum",
+    "price_myr": 35,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "niacinamide",
+      "hyaluronic acid",
+      "kakadu plum",
+      "4-butylresorcinol",
+      "panthenol"
+    ],
+    "functional_tags": [
+      "humectant",
+      "anti-inflammatory",
+      "antioxidant",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin",
+      "Dry & Dehydrated Skin"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Serum with niacinamide, hyaluronic acid, kakadu plum. Targets: dull skin, dry & dehydrated skin, dark spots & acne marks.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SAF-S-001"
+  },
+  {
+    "id": 54,
+    "name": "Perfect White 3X Anti Dark Spot Serum Ampoule",
+    "brand": "Safi",
+    "category": "serum",
+    "price_myr": 35,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "vitamin c",
+      "resveratrol",
+      "niacinamide",
+      "kakadu plum",
+      "4-butylresorcinol",
+      "hyaluronic acid"
+    ],
+    "functional_tags": [
+      "humectant",
+      "anti-inflammatory",
+      "antioxidant",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin",
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Serum with vitamin c, resveratrol, niacinamide. Targets: dark spots & acne marks, dull skin, rough / uneven skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SAF-S-002"
+  },
+  {
+    "id": 55,
+    "name": "Youth Gold Lifting Brightening C Serum Elixir",
+    "brand": "Safi",
+    "category": "serum",
+    "price_myr": 35,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots",
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "gold peptide",
+      "vitamin c",
+      "vitamin e",
+      "curcumin complex",
+      "nano 24k gold peptide"
+    ],
+    "functional_tags": [
+      "anti-inflammatory",
+      "antioxidant",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Serum with gold peptide, vitamin c, vitamin e. Targets: dull skin, dark spots & acne marks, fine lines & wrinkles.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SAF-S-003"
+  },
+  {
+    "id": 56,
+    "name": "Y.Gold PDRN Boost Repair Serum",
+    "brand": "Safi",
+    "category": "serum",
+    "price_myr": 35,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "pdrn (sodium dna)",
+      "cica",
+      "ceramide 3",
+      "collagen peptide",
+      "curcumin",
+      "nano 24k gold peptide",
+      "niacinamide",
+      "hyaluronic acid"
+    ],
+    "functional_tags": [
+      "humectant",
+      "emollient",
+      "anti-inflammatory",
+      "antioxidant",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin",
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Serum with pdrn (sodium dna), cica, ceramide 3. Targets: dull skin, fine lines & wrinkles, rough / uneven skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SAF-S-004"
+  },
+  {
+    "id": 57,
+    "name": "SA Smoothing Cleanser",
+    "brand": "CeraVe",
+    "category": "cleanser",
+    "price_myr": 60,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "dry"
+    ],
+    "suitable_conditions": [
+      "pores"
+    ],
+    "key_ingredients": [
+      "salicylic acid",
+      "ceramide ap",
+      "niacinamide",
+      "hyaluronic acid"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "humectant",
+      "emollient",
+      "anti-inflammatory",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Rough / Uneven Skin",
+      "Dry & Dehydrated Skin"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Cleanser with salicylic acid, ceramide ap, niacinamide. Targets: rough / uneven skin, dry & dehydrated skin, large / visible pores.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "CER-CL-003"
+  },
+  {
+    "id": 58,
+    "name": "Acne Blemish Control Cleanser",
+    "brand": "CeraVe",
+    "category": "cleanser",
+    "price_myr": 60,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "blackheads",
+      "pores"
+    ],
+    "key_ingredients": [
+      "salicylic acid",
+      "niacinamide",
+      "ceramide eop",
+      "hectorite",
+      "hyaluronic acid"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "humectant",
+      "emollient",
+      "anti-inflammatory",
+      "brightening"
+    ],
+    "other_concerns": [],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Cleanser with salicylic acid, niacinamide, ceramide eop. Targets: acne & pimples, blackheads & whiteheads, large / visible pores.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "CER-CL-004"
+  },
+  {
+    "id": 59,
+    "name": "Hydrating Foaming Oil Cleanser",
+    "brand": "CeraVe",
+    "category": "cleanser",
+    "price_myr": 60,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "dry",
+      "normal"
+    ],
+    "suitable_conditions": [],
+    "key_ingredients": [
+      "ceramide 3",
+      "ceramide ap",
+      "ceramide eop",
+      "squalane",
+      "hyaluronic acid",
+      "glycerin"
+    ],
+    "functional_tags": [
+      "humectant",
+      "emollient"
+    ],
+    "other_concerns": [
+      "Dry & Dehydrated Skin",
+      "Redness & Irritation"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Cleanser with ceramide 3, ceramide ap, ceramide eop. Targets: dry & dehydrated skin, redness & irritation.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "CER-CL-005"
+  },
+  {
+    "id": 60,
+    "name": "Resurfacing Retinol Serum",
+    "brand": "CeraVe",
+    "category": "serum",
+    "price_myr": 95,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots",
+      "pores"
+    ],
+    "key_ingredients": [
+      "retinol",
+      "niacinamide",
+      "ceramide 3",
+      "ceramide ap",
+      "ceramide eop",
+      "licorice root extract",
+      "hyaluronic acid"
+    ],
+    "functional_tags": [
+      "humectant",
+      "emollient",
+      "anti-inflammatory",
+      "brightening",
+      "retinoid"
+    ],
+    "other_concerns": [
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": false,
+    "description": "Serum with retinol, niacinamide, ceramide 3. Targets: dark spots & acne marks, large / visible pores, rough / uneven skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "CER-S-001"
+  },
+  {
+    "id": 61,
+    "name": "Skin Renewing Retinol Serum",
+    "brand": "CeraVe",
+    "category": "serum",
+    "price_myr": 95,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "retinol",
+      "hyaluronic acid",
+      "niacinamide",
+      "ceramide 3",
+      "ceramide ap",
+      "ceramide eop"
+    ],
+    "functional_tags": [
+      "humectant",
+      "emollient",
+      "anti-inflammatory",
+      "brightening",
+      "retinoid"
+    ],
+    "other_concerns": [
+      "Rough / Uneven Skin",
+      "Dull Skin"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": false,
+    "description": "Serum with retinol, hyaluronic acid, niacinamide. Targets: fine lines & wrinkles, rough / uneven skin, dull skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "CER-S-002"
+  },
+  {
+    "id": 62,
+    "name": "Bye Bye Blackhead 30 Days Miracle Green Tea Tox Bubble Cleanser",
+    "brand": "Some By Mi",
+    "category": "cleanser",
+    "price_myr": 48,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily"
+    ],
+    "suitable_conditions": [
+      "blackheads",
+      "pores"
+    ],
+    "key_ingredients": [
+      "green tea",
+      "willow bark",
+      "tea tree leaf water",
+      "tea tree",
+      "centella asiatica"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "anti-inflammatory",
+      "antioxidant"
+    ],
+    "other_concerns": [
+      "Dull Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with green tea, willow bark, tea tree leaf water. Targets: blackheads & whiteheads, large / visible pores, dull skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SBM-CL-002"
+  },
+  {
+    "id": 63,
+    "name": "Yuja Niacin Brightening All-In-One Cleanser",
+    "brand": "Some By Mi",
+    "category": "cleanser",
+    "price_myr": 48,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "citrus junos fruit extract",
+      "niacinamide",
+      "vitamin c",
+      "gluconolactone",
+      "hyaluronic acid",
+      "panthenol"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "humectant",
+      "anti-inflammatory",
+      "antioxidant",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin",
+      "Dry & Dehydrated Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with citrus junos fruit extract, niacinamide, vitamin c. Targets: dull skin, dark spots & acne marks, dry & dehydrated skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SBM-CL-003"
+  },
+  {
+    "id": 64,
+    "name": "Beta Panthenol Repair Gel Cleanser",
+    "brand": "Some By Mi",
+    "category": "cleanser",
+    "price_myr": 48,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [],
+    "key_ingredients": [
+      "panthenol",
+      "beta-sitosterol",
+      "probiotics",
+      "gluconolactone",
+      "glycerin",
+      "allantoin"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "humectant",
+      "emollient",
+      "anti-inflammatory"
+    ],
+    "other_concerns": [
+      "Dry & Dehydrated Skin",
+      "Redness & Irritation",
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Cleanser with panthenol, beta-sitosterol, probiotics. Targets: dry & dehydrated skin, redness & irritation, rough / uneven skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SBM-CL-004"
+  },
+  {
+    "id": 65,
+    "name": "AHA.BHA.PHA 30 Days Miracle Toner",
+    "brand": "Some By Mi",
+    "category": "toner",
+    "price_myr": 55,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "blackheads",
+      "pores"
+    ],
+    "key_ingredients": [
+      "tea tree leaf water",
+      "tea tree",
+      "niacinamide",
+      "salicylic acid"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "anti-inflammatory",
+      "brightening"
+    ],
+    "other_concerns": [],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Toner with tea tree leaf water, niacinamide, salicylic acid. Targets: acne & pimples, blackheads & whiteheads, large / visible pores.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SBM-T-001"
+  },
+  {
+    "id": 66,
+    "name": "AHA.BHA.PHA 30 Days Miracle Serum",
+    "brand": "Some By Mi",
+    "category": "serum",
+    "price_myr": 65,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "dark spots",
+      "pores"
+    ],
+    "key_ingredients": [
+      "centella asiatica",
+      "tea tree leaf water",
+      "tea tree",
+      "niacinamide",
+      "green tea",
+      "madecassoside"
+    ],
+    "functional_tags": [
+      "anti-inflammatory",
+      "antioxidant",
+      "brightening"
+    ],
+    "other_concerns": [],
+    "fragrance_free": false,
+    "alcohol_free": false,
+    "description": "Serum with centella asiatica, tea tree leaf water, niacinamide. Targets: acne & pimples, dark spots & acne marks, large / visible pores.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SBM-S-001"
+  },
+  {
+    "id": 67,
+    "name": "Yuja Niacin Anti Blemish Serum",
+    "brand": "Some By Mi",
+    "category": "serum",
+    "price_myr": 65,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "citrus junos fruit extract",
+      "niacinamide",
+      "alpha-bisabolol"
+    ],
+    "functional_tags": [
+      "anti-inflammatory",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin",
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Serum with citrus junos fruit extract, niacinamide, alpha-bisabolol. Targets: dark spots & acne marks, dull skin, rough / uneven skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SBM-S-002"
+  },
+  {
+    "id": 68,
+    "name": "Panthenol Gentle Gel Cleanser",
+    "brand": "Skintific",
+    "category": "cleanser",
+    "price_myr": 40,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne"
+    ],
+    "key_ingredients": [
+      "panthenol",
+      "ceramide 3",
+      "ceramide ns/ng",
+      "ceramide as",
+      "ceramide eop",
+      "ceramide ap",
+      "centella asiatica",
+      "hyaluronic acid",
+      "amino acids"
+    ],
+    "functional_tags": [
+      "humectant",
+      "emollient",
+      "anti-inflammatory"
+    ],
+    "other_concerns": [
+      "Dry & Dehydrated Skin",
+      "Redness & Irritation"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Cleanser with panthenol, ceramide 3, ceramide ns/ng. Targets: acne & pimples, dry & dehydrated skin, redness & irritation.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SKI-CL-001"
+  },
+  {
+    "id": 69,
+    "name": "5X Ceramide Low pH Cleanser",
+    "brand": "Skintific",
+    "category": "cleanser",
+    "price_myr": 40,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "pores"
+    ],
+    "key_ingredients": [
+      "ceramide 3",
+      "ceramide ns/ng",
+      "ceramide as",
+      "ceramide eop",
+      "ceramide ap",
+      "hyaluronic acid",
+      "amino acids",
+      "cholesterol",
+      "allantoin"
+    ],
+    "functional_tags": [
+      "humectant",
+      "emollient",
+      "anti-inflammatory"
+    ],
+    "other_concerns": [
+      "Dry & Dehydrated Skin"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Cleanser with ceramide 3, ceramide ns/ng, ceramide as. Targets: acne & pimples, dry & dehydrated skin, large / visible pores.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SKI-CL-002"
+  },
+  {
+    "id": 70,
+    "name": "Niacinamide Brightening Facial Cleanser",
+    "brand": "Skintific",
+    "category": "cleanser",
+    "price_myr": 40,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots",
+      "pores"
+    ],
+    "key_ingredients": [
+      "niacinamide",
+      "alpha-arbutin",
+      "ceramide 3",
+      "ceramide ns/ng",
+      "ceramide as",
+      "ceramide eop",
+      "ceramide ap",
+      "bromelain",
+      "papain",
+      "centella asiatica",
+      "hyaluronic acid"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "humectant",
+      "emollient",
+      "anti-inflammatory",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Cleanser with niacinamide, alpha-arbutin, ceramide 3. Targets: dull skin, dark spots & acne marks, large / visible pores.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SKI-CL-003"
+  },
+  {
+    "id": 71,
+    "name": "3X Acid Acne Gel Cleanser",
+    "brand": "Skintific",
+    "category": "cleanser",
+    "price_myr": 40,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "blackheads",
+      "pores"
+    ],
+    "key_ingredients": [
+      "salicylic acid",
+      "lactic acid",
+      "lactobionic acid"
+    ],
+    "functional_tags": [
+      "exfoliant"
+    ],
+    "other_concerns": [],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with salicylic acid, lactic acid, lactobionic acid. Targets: acne & pimples, blackheads & whiteheads, large / visible pores.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SKI-CL-004"
+  },
+  {
+    "id": 72,
+    "name": "Damask Rose Brightening Whipped Cream Cleanser",
+    "brand": "Skintific",
+    "category": "cleanser",
+    "price_myr": 40,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [],
+    "key_ingredients": [
+      "niacinamide",
+      "damask rose flower water",
+      "beta-glucan"
+    ],
+    "functional_tags": [
+      "humectant",
+      "anti-inflammatory",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin",
+      "Rough / Uneven Skin",
+      "Dry & Dehydrated Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with niacinamide, damask rose flower water, beta-glucan. Targets: dull skin, rough / uneven skin, dry & dehydrated skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SKI-CL-005"
+  },
+  {
+    "id": 73,
+    "name": "5X Ceramide Soothing Toner",
+    "brand": "Skintific",
+    "category": "toner",
+    "price_myr": 45,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [],
+    "key_ingredients": [
+      "ceramide 3",
+      "ceramide ns/ng",
+      "ceramide as",
+      "ceramide eop",
+      "ceramide ap",
+      "centella asiatica",
+      "panthenol",
+      "hyaluronic acid",
+      "bifida ferment lysate"
+    ],
+    "functional_tags": [
+      "humectant",
+      "emollient",
+      "anti-inflammatory"
+    ],
+    "other_concerns": [
+      "Dry & Dehydrated Skin",
+      "Redness & Irritation",
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Toner with ceramide 3, ceramide ns/ng, ceramide as. Targets: dry & dehydrated skin, redness & irritation, rough / uneven skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SKI-T-001"
+  },
+  {
+    "id": 74,
+    "name": "Niacinamide Brightening Essence Toner",
+    "brand": "Skintific",
+    "category": "toner",
+    "price_myr": 45,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "niacinamide",
+      "tranexamic acid",
+      "alpha-arbutin",
+      "vitamin c",
+      "ceramide 3",
+      "ceramide ns/ng",
+      "ceramide as",
+      "ceramide eop",
+      "ceramide ap",
+      "centella asiatica",
+      "allantoin"
+    ],
+    "functional_tags": [
+      "emollient",
+      "anti-inflammatory",
+      "antioxidant",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin",
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Toner with niacinamide, tranexamic acid, alpha-arbutin. Targets: dark spots & acne marks, dull skin, rough / uneven skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SKI-T-002"
+  },
+  {
+    "id": 75,
+    "name": "10% Niacinamide Brightening Serum",
+    "brand": "Skintific",
+    "category": "serum",
+    "price_myr": 60,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots",
+      "pores"
+    ],
+    "key_ingredients": [
+      "niacinamide",
+      "alpha-arbutin",
+      "centella asiatica"
+    ],
+    "functional_tags": [
+      "anti-inflammatory",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Serum with niacinamide, alpha-arbutin, centella asiatica. Targets: dark spots & acne marks, dull skin, large / visible pores.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SKI-S-001"
+  },
+  {
+    "id": 76,
+    "name": "5X Ceramide Barrier Repair Serum",
+    "brand": "Skintific",
+    "category": "serum",
+    "price_myr": 60,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [],
+    "key_ingredients": [
+      "ceramide 3",
+      "ceramide ns/ng",
+      "ceramide as",
+      "ceramide eop",
+      "ceramide ap",
+      "bifida ferment lysate",
+      "centella asiatica"
+    ],
+    "functional_tags": [
+      "emollient",
+      "anti-inflammatory"
+    ],
+    "other_concerns": [
+      "Dry & Dehydrated Skin",
+      "Redness & Irritation",
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Serum with ceramide 3, ceramide ns/ng, ceramide as. Targets: dry & dehydrated skin, redness & irritation, rough / uneven skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SKI-S-002"
+  },
+  {
+    "id": 77,
+    "name": "2% Salicylic Acid Anti Acne Serum",
+    "brand": "Skintific",
+    "category": "serum",
+    "price_myr": 60,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "blackheads",
+      "pores"
+    ],
+    "key_ingredients": [
+      "salicylic acid",
+      "niacinamide",
+      "ceramide ap",
+      "ceramide 3",
+      "ceramide ns/ng"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "emollient",
+      "anti-inflammatory",
+      "brightening"
+    ],
+    "other_concerns": [],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Serum with salicylic acid, niacinamide, ceramide ap. Targets: acne & pimples, blackheads & whiteheads, large / visible pores.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "SKI-S-003"
+  },
+  {
+    "id": 78,
+    "name": "Milk Amino Acids Brightening Cleanser",
+    "brand": "Glad2Glow",
+    "category": "cleanser",
+    "price_myr": 25,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [],
+    "key_ingredients": [
+      "milk protein",
+      "niacinamide",
+      "ceramide 3",
+      "ceramide ns/ng",
+      "ceramide as",
+      "ceramide eop",
+      "ceramide ap"
+    ],
+    "functional_tags": [
+      "emollient",
+      "anti-inflammatory",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin",
+      "Dry & Dehydrated Skin",
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with milk protein, niacinamide, ceramide 3. Targets: dull skin, dry & dehydrated skin, rough / uneven skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "G2G-CL-001"
+  },
+  {
+    "id": 79,
+    "name": "Niacinamide Serum Facial Wash",
+    "brand": "Glad2Glow",
+    "category": "cleanser",
+    "price_myr": 25,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "niacinamide",
+      "sakura flower extract",
+      "ceramide 3",
+      "ceramide ns/ng",
+      "ceramide as",
+      "ceramide eop",
+      "ceramide ap"
+    ],
+    "functional_tags": [
+      "emollient",
+      "anti-inflammatory",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin",
+      "Dry & Dehydrated Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with niacinamide, sakura flower extract, ceramide 3. Targets: dull skin, dark spots & acne marks, dry & dehydrated skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "G2G-CL-002"
+  },
+  {
+    "id": 80,
+    "name": "Centella Salicylic Acid Acne Gel Cleanser",
+    "brand": "Glad2Glow",
+    "category": "cleanser",
+    "price_myr": 25,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "blackheads"
+    ],
+    "key_ingredients": [
+      "salicylic acid",
+      "centella asiatica"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "anti-inflammatory"
+    ],
+    "other_concerns": [
+      "Redness & Irritation"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with salicylic acid, centella asiatica. Targets: acne & pimples, blackheads & whiteheads, redness & irritation.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "G2G-CL-003"
+  },
+  {
+    "id": 81,
+    "name": "Deep Pore Clean Facial Wash",
+    "brand": "Glad2Glow",
+    "category": "cleanser",
+    "price_myr": 25,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "blackheads",
+      "pores"
+    ],
+    "key_ingredients": [
+      "salicylic acid",
+      "volcanic soil"
+    ],
+    "functional_tags": [
+      "exfoliant"
+    ],
+    "other_concerns": [],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with salicylic acid, volcanic soil. Targets: acne & pimples, blackheads & whiteheads, large / visible pores.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "G2G-CL-004"
+  },
+  {
+    "id": 82,
+    "name": "Blueberry Ceramide Low pH Gel Cleanser",
+    "brand": "Glad2Glow",
+    "category": "cleanser",
+    "price_myr": 25,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "pores"
+    ],
+    "key_ingredients": [
+      "blueberry fruit extract",
+      "ceramide ns/ng",
+      "ceramide 3",
+      "ceramide as",
+      "ceramide ap",
+      "centella asiatica leaf extract"
+    ],
+    "functional_tags": [
+      "emollient",
+      "anti-inflammatory",
+      "antioxidant"
+    ],
+    "other_concerns": [
+      "Dry & Dehydrated Skin",
+      "Redness & Irritation"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Cleanser with blueberry fruit extract, ceramide ns/ng, ceramide 3. Targets: dry & dehydrated skin, large / visible pores, redness & irritation.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "G2G-CL-005"
+  },
+  {
+    "id": 83,
+    "name": "7% Glycolic Acid Toner",
+    "brand": "Glad2Glow",
+    "category": "toner",
+    "price_myr": 28,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "pores"
+    ],
+    "key_ingredients": [
+      "glycolic acid",
+      "panthenol",
+      "portulaca oleracea extract"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "humectant",
+      "anti-inflammatory"
+    ],
+    "other_concerns": [
+      "Dull Skin",
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Toner with glycolic acid, panthenol, portulaca oleracea extract. Targets: dull skin, rough / uneven skin, large / visible pores.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "G2G-T-001"
+  },
+  {
+    "id": 84,
+    "name": "Pomegranate Niacinamide Brightening Toner",
+    "brand": "Glad2Glow",
+    "category": "toner",
+    "price_myr": 28,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "niacinamide",
+      "pomegranate fruit extract",
+      "allantoin"
+    ],
+    "functional_tags": [
+      "anti-inflammatory",
+      "antioxidant",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin",
+      "Dry & Dehydrated Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Toner with niacinamide, pomegranate fruit extract, allantoin. Targets: dull skin, dark spots & acne marks, dry & dehydrated skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "G2G-T-002"
+  },
+  {
+    "id": 85,
+    "name": "Pomegranate Niacinamide Power Bright Serum",
+    "brand": "Glad2Glow",
+    "category": "serum",
+    "price_myr": 32,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "niacinamide",
+      "alpha-arbutin",
+      "pomegranate fruit extract"
+    ],
+    "functional_tags": [
+      "anti-inflammatory",
+      "antioxidant",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin",
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": true,
+    "alcohol_free": true,
+    "description": "Serum with niacinamide, alpha-arbutin, pomegranate fruit extract. Targets: dark spots & acne marks, dull skin, rough / uneven skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "G2G-S-001"
+  },
+  {
+    "id": 86,
+    "name": "PDRN 10% Niacinamide 3% TXA Brightening Serum",
+    "brand": "Glad2Glow",
+    "category": "serum",
+    "price_myr": 32,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "pdrn (sodium dna)",
+      "niacinamide",
+      "tranexamic acid"
+    ],
+    "functional_tags": [
+      "anti-inflammatory",
+      "brightening"
+    ],
+    "other_concerns": [
+      "Dull Skin",
+      "Rough / Uneven Skin"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Serum with pdrn (sodium dna), niacinamide, tranexamic acid. Targets: dark spots & acne marks, dull skin, rough / uneven skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "G2G-S-002"
+  },
+  {
+    "id": 87,
+    "name": "Radiance Glow Serum Spray",
+    "brand": "Glad2Glow",
+    "category": "serum",
+    "price_myr": 32,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [],
+    "key_ingredients": [
+      "white truffle extract",
+      "panthenol",
+      "sodium hyaluronate",
+      "hyaluronic acid"
+    ],
+    "functional_tags": [
+      "humectant",
+      "anti-inflammatory"
+    ],
+    "other_concerns": [
+      "Dry & Dehydrated Skin",
+      "Dull Skin",
+      "Redness & Irritation"
+    ],
+    "fragrance_free": false,
+    "alcohol_free": true,
+    "description": "Serum with white truffle extract, panthenol, sodium hyaluronate. Targets: dry & dehydrated skin, dull skin, redness & irritation.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ],
+    "source_id": "G2G-S-003"
+  },
+  {
+    "id": 88,
+    "name": "Moisturising Lotion",
+    "brand": "CeraVe",
+    "category": "moisturizer",
+    "price_myr": 60,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "dry",
+      "normal"
+    ],
+    "suitable_conditions": [],
+    "key_ingredients": [
+      "ceramides",
+      "hyaluronic acid",
+      "glycerin"
+    ],
+    "functional_tags": [
+      "humectant",
+      "emollient",
+      "barrier-repair"
+    ],
+    "description": "Lightweight daily lotion with 3 essential ceramides. Hydrates and supports the skin barrier.",
+    "how_to_use": "Apply morning and night after cleansing.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 89,
+    "name": "PM Facial Moisturizing Lotion",
+    "brand": "CeraVe",
+    "category": "moisturizer",
+    "price_myr": 70,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "combination",
+      "normal"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "pores",
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "niacinamide",
+      "ceramides",
+      "hyaluronic acid"
+    ],
+    "functional_tags": [
+      "humectant",
+      "emollient",
+      "anti-inflammatory",
+      "brightening",
+      "oil-control",
+      "non-comedogenic"
+    ],
+    "description": "Oil-free night lotion with niacinamide. Hydrates without clogging pores.",
+    "how_to_use": "Apply at night as the last step.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Moisturising Cream",
+    "brand": "CeraVe",
+    "category": "moisturizer",
+    "price_myr": 80,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "dry"
+    ],
+    "suitable_conditions": [],
+    "key_ingredients": [
+      "ceramides",
+      "hyaluronic acid"
+    ],
+    "functional_tags": [
+      "humectant",
+      "emollient",
+      "barrier-repair"
+    ],
+    "description": "Rich cream for dry to very dry skin. Locks in moisture for 24 hours.",
+    "how_to_use": "Apply morning and night.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Moisturising Cream",
+    "brand": "Cetaphil",
+    "category": "moisturizer",
+    "price_myr": 55,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "dry",
+      "normal"
+    ],
+    "suitable_conditions": [],
+    "key_ingredients": [
+      "glycerin",
+      "panthenol",
+      "shea butter"
+    ],
+    "functional_tags": [
+      "humectant",
+      "emollient",
+      "anti-inflammatory",
+      "gentle"
+    ],
+    "description": "Rich, fragrance-free cream for dry and sensitive skin.",
+    "how_to_use": "Apply as needed, morning and night.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Hydro Boost Water Gel",
+    "brand": "Neutrogena",
+    "category": "moisturizer",
+    "price_myr": 65,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "combination",
+      "normal",
+      "dry"
+    ],
+    "suitable_conditions": [
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "hyaluronic acid",
+      "glycerin"
+    ],
+    "functional_tags": [
+      "humectant",
+      "oil-free"
+    ],
+    "description": "Light gel-cream with hyaluronic acid. Quenches thirst without feeling greasy.",
+    "how_to_use": "Apply morning and night after serum.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Cicaplast Baume B5",
+    "brand": "La Roche-Posay",
+    "category": "moisturizer",
+    "price_myr": 60,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [],
+    "key_ingredients": [
+      "panthenol",
+      "madecassoside",
+      "glycerin"
+    ],
+    "functional_tags": [
+      "humectant",
+      "anti-inflammatory",
+      "soothing",
+      "barrier-repair"
+    ],
+    "description": "Soothing balm that helps calm irritated, dry skin and repair the barrier.",
+    "how_to_use": "Apply a thin layer on irritated or dry areas, or as a night cream.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Oil-Free Ultra-Moisturizing Lotion",
+    "brand": "COSRX",
+    "category": "moisturizer",
+    "price_myr": 55,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "pores"
+    ],
+    "key_ingredients": [
+      "birch sap",
+      "hyaluronic acid"
+    ],
+    "functional_tags": [
+      "humectant",
+      "oil-free",
+      "non-comedogenic"
+    ],
+    "description": "Oil-free lotion with birch sap for hydration that stays light on oily skin.",
+    "how_to_use": "Apply morning and night.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 95,
+    "name": "5X Ceramide Barrier Repair Moisture Gel",
+    "brand": "Skintific",
+    "category": "moisturizer",
+    "price_myr": 50,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "combination",
+      "normal",
+      "dry"
+    ],
+    "suitable_conditions": [],
+    "key_ingredients": [
+      "ceramides",
+      "hyaluronic acid",
+      "panthenol"
+    ],
+    "functional_tags": [
+      "humectant",
+      "emollient",
+      "anti-inflammatory",
+      "barrier-repair"
+    ],
+    "description": "Gel moisturiser with 5 types of ceramides to strengthen the skin barrier.",
+    "how_to_use": "Apply morning and night.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Natural Moisturizing Factors + HA",
+    "brand": "The Ordinary",
+    "category": "moisturizer",
+    "price_myr": 35,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [],
+    "key_ingredients": [
+      "hyaluronic acid",
+      "glycerin",
+      "amino acids"
+    ],
+    "functional_tags": [
+      "humectant",
+      "gentle"
+    ],
+    "description": "Simple, affordable moisturiser that mimics the skin's natural moisturising factors.",
+    "how_to_use": "Apply morning and night.",
+    "stores": [
+      "sephora",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Regenerist Micro-Sculpting Cream",
+    "brand": "Olay",
+    "category": "moisturizer",
+    "price_myr": 120,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "dry",
+      "normal"
+    ],
+    "suitable_conditions": [
+      "wrinkles",
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "niacinamide",
+      "peptides",
+      "hyaluronic acid"
+    ],
+    "functional_tags": [
+      "humectant",
+      "anti-inflammatory",
+      "brightening",
+      "anti-aging"
+    ],
+    "description": "Anti-ageing cream to help firm the skin and soften the look of fine lines.",
+    "how_to_use": "Apply morning and night. Use SPF in the day.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Advanced Snail 92 All in One Cream",
+    "brand": "COSRX",
+    "category": "moisturizer",
+    "price_myr": 60,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots",
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "snail secretion filtrate",
+      "hyaluronic acid"
+    ],
+    "functional_tags": [
+      "humectant",
+      "healing"
+    ],
+    "description": "Lightweight cream with 92% snail mucin to hydrate and support skin repair.",
+    "how_to_use": "Apply morning and night.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Azelaic Acid Suspension 10%",
+    "brand": "The Ordinary",
+    "category": "treatment",
+    "price_myr": 45,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "azelaic acid"
+    ],
+    "functional_tags": [
+      "anti-inflammatory",
+      "brightening",
+      "anti-acne"
+    ],
+    "description": "Gentle acid that helps with breakouts, redness and dark marks.",
+    "how_to_use": "Apply a thin layer once or twice a day after cleansing. Start once a day.",
+    "stores": [
+      "sephora",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 100,
+    "name": "10% Azelaic Acid Booster",
+    "brand": "Paula's Choice",
+    "category": "treatment",
+    "price_myr": 160,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "azelaic acid",
+      "salicylic acid"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "anti-inflammatory",
+      "brightening",
+      "anti-acne"
+    ],
+    "description": "Booster with azelaic acid for uneven tone, bumps and breakouts.",
+    "how_to_use": "Apply after toner, once or twice a day.",
+    "stores": [
+      "sephora",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 101,
+    "name": "Adapalene Gel 0.1%",
+    "brand": "Differin",
+    "category": "treatment",
+    "price_myr": 55,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "combination",
+      "normal"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "blackheads"
+    ],
+    "key_ingredients": [
+      "adapalene"
+    ],
+    "functional_tags": [
+      "retinoid",
+      "anti-acne",
+      "cell-turnover"
+    ],
+    "description": "Retinoid (adapalene) that unclogs pores and helps prevent new breakouts. Not for pregnancy. Check availability with a pharmacist.",
+    "how_to_use": "Pea-sized amount on clean dry skin at night, 2-3 nights a week to start. Wear SPF in the morning.",
+    "stores": [
+      "watsons",
+      "guardian"
+    ]
+  },
+  {
+    "id": 102,
+    "name": "AC Gel 5% Benzoyl Peroxide",
+    "brand": "Benzac",
+    "category": "treatment",
+    "price_myr": 30,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne"
+    ],
+    "key_ingredients": [
+      "benzoyl peroxide"
+    ],
+    "functional_tags": [
+      "anti-acne",
+      "antibacterial"
+    ],
+    "description": "Kills acne-causing bacteria. Good for active pimples.",
+    "how_to_use": "Thin layer on affected areas once a day, then build up. Can dry skin.",
+    "stores": [
+      "watsons",
+      "guardian"
+    ]
+  },
+  {
+    "id": 103,
+    "name": "BHA Blackhead Power Liquid",
+    "brand": "COSRX",
+    "category": "treatment",
+    "price_myr": 60,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "combination",
+      "normal"
+    ],
+    "suitable_conditions": [
+      "blackheads",
+      "pores"
+    ],
+    "key_ingredients": [
+      "bha",
+      "betaine salicylate"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "pore-minimizing"
+    ],
+    "description": "Gentle BHA liquid that clears blackheads and smooths texture.",
+    "how_to_use": "Apply with cotton pad after cleansing, 2-3 times a week at first.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 104,
+    "name": "Skin Perfecting 2% BHA Liquid Exfoliant",
+    "brand": "Paula's Choice",
+    "category": "treatment",
+    "price_myr": 135,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "combination",
+      "normal"
+    ],
+    "suitable_conditions": [
+      "blackheads",
+      "pores",
+      "acne"
+    ],
+    "key_ingredients": [
+      "salicylic acid"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "anti-acne"
+    ],
+    "description": "Popular 2% salicylic acid exfoliant for clogged pores and bumps.",
+    "how_to_use": "Apply after cleansing, 1-2 times a day as tolerated. Use SPF.",
+    "stores": [
+      "sephora",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 105,
+    "name": "Acne Pimple Master Patch",
+    "brand": "COSRX",
+    "category": "treatment",
+    "price_myr": 15,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne"
+    ],
+    "key_ingredients": [
+      "hydrocolloid"
+    ],
+    "functional_tags": [
+      "spot-treatment",
+      "anti-acne"
+    ],
+    "description": "Hydrocolloid patches that absorb pus and protect pimples from picking.",
+    "how_to_use": "Stick on a clean, dry pimple and leave 6-8 hours.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 106,
+    "name": "Granactive Retinoid 2% Emulsion",
+    "brand": "The Ordinary",
+    "category": "treatment",
+    "price_myr": 40,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "normal",
+      "combination",
+      "dry"
+    ],
+    "suitable_conditions": [
+      "wrinkles",
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "retinoid",
+      "granactive retinoid",
+      "squalane"
+    ],
+    "functional_tags": [
+      "emollient",
+      "retinoid",
+      "anti-aging"
+    ],
+    "description": "Gentler retinoid emulsion for fine lines and uneven tone. Not for pregnancy.",
+    "how_to_use": "Apply at night, 2-3 nights a week to start. Wear SPF in the morning.",
+    "stores": [
+      "sephora",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 107,
+    "name": "Retinol Intense Reactivating Serum",
+    "brand": "Some By Mi",
+    "category": "treatment",
+    "price_myr": 90,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "normal",
+      "combination",
+      "dry"
+    ],
+    "suitable_conditions": [
+      "wrinkles",
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "retinol",
+      "ceramides"
+    ],
+    "functional_tags": [
+      "emollient",
+      "retinoid",
+      "anti-aging",
+      "cell-turnover"
+    ],
+    "description": "Retinol serum to help fine lines and rough texture. Not for pregnancy.",
+    "how_to_use": "Apply at night, 2-3 nights a week to start. Wear SPF in the morning.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 108,
+    "name": "Mandelic Acid 10% + HA",
+    "brand": "The Ordinary",
+    "category": "treatment",
+    "price_myr": 40,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "mandelic acid",
+      "hyaluronic acid"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "humectant",
+      "brightening"
+    ],
+    "description": "Mild AHA that smooths texture and fades acne marks. Gentler than glycolic acid.",
+    "how_to_use": "Apply at night, 1-2 times a week to start. Use SPF the next day.",
+    "stores": [
+      "sephora",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 109,
+    "name": "Lactic Acid 10% + HA",
+    "brand": "The Ordinary",
+    "category": "treatment",
+    "price_myr": 40,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots",
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "lactic acid",
+      "hyaluronic acid"
+    ],
+    "functional_tags": [
+      "exfoliant",
+      "humectant",
+      "brightening"
+    ],
+    "description": "Gentle exfoliating acid for dullness and rough texture.",
+    "how_to_use": "Apply at night, once or twice a week. Use SPF the next day.",
+    "stores": [
+      "sephora",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 110,
+    "name": "Anti-Pigment Dual Serum",
+    "brand": "Eucerin",
+    "category": "treatment",
+    "price_myr": 150,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "thiamidol"
+    ],
+    "functional_tags": [
+      "brightening",
+      "anti-pigment"
+    ],
+    "description": "Serum with thiamidol to fade dark spots and prevent new ones.",
+    "how_to_use": "Apply morning and night, then moisturiser and SPF.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 111,
+    "name": "Freshly Juiced Vitamin Drop",
+    "brand": "Klairs",
+    "category": "serum",
+    "price_myr": 75,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "vitamin c",
+      "vitamin e"
+    ],
+    "functional_tags": [
+      "antioxidant",
+      "brightening"
+    ],
+    "description": "Gentle 5% vitamin C serum for a brighter, more even tone.",
+    "how_to_use": "Apply in the morning after cleansing, before moisturiser and SPF.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 112,
+    "name": "Vitamin C Brightening Serum",
+    "brand": "Melano CC",
+    "category": "serum",
+    "price_myr": 45,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "combination",
+      "normal"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "vitamin c",
+      "vitamin e"
+    ],
+    "functional_tags": [
+      "antioxidant",
+      "brightening"
+    ],
+    "description": "Vitamin C serum that helps fade acne marks and dark spots.",
+    "how_to_use": "Apply morning and night on clean skin.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 113,
+    "name": "UV Super Moisture Gel SPF50+ PA++++",
+    "brand": "Skin Aqua",
+    "category": "sunscreen",
+    "price_myr": 40,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots",
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "hyaluronic acid",
+      "collagen"
+    ],
+    "functional_tags": [
+      "humectant",
+      "sun-protection",
+      "lightweight"
+    ],
+    "description": "Light, watery sunscreen gel that layers well under makeup.",
+    "how_to_use": "Apply as the last morning step. Reapply every 2 hours outdoors.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 114,
+    "name": "Perfect UV Sunscreen Skincare Milk SPF50+",
+    "brand": "Anessa",
+    "category": "sunscreen",
+    "price_myr": 95,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots",
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "hyaluronic acid"
+    ],
+    "functional_tags": [
+      "humectant",
+      "sun-protection",
+      "water-resistant"
+    ],
+    "description": "Strong, sweat- and water-resistant sunscreen milk for outdoor days.",
+    "how_to_use": "Apply as the last morning step. Reapply every 2 hours outdoors.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 115,
+    "name": "Ultra Sheer Dry-Touch Sunscreen SPF50+",
+    "brand": "Neutrogena",
+    "category": "sunscreen",
+    "price_myr": 40,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "combination",
+      "normal"
+    ],
+    "suitable_conditions": [
+      "dark spots",
+      "pores"
+    ],
+    "key_ingredients": [],
+    "functional_tags": [
+      "sun-protection",
+      "oil-free"
+    ],
+    "description": "Dry-touch, non-greasy sunscreen suited for oily skin.",
+    "how_to_use": "Apply 15 minutes before going out. Reapply every 2 hours.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 116,
+    "name": "Anthelios UVMune 400 Invisible Fluid SPF50+",
+    "brand": "La Roche-Posay",
+    "category": "sunscreen",
+    "price_myr": 85,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "combination",
+      "normal"
+    ],
+    "suitable_conditions": [
+      "dark spots",
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "mexoryl"
+    ],
+    "functional_tags": [
+      "sun-protection",
+      "lightweight"
+    ],
+    "description": "Very high protection against UVA and UVB in a light, invisible fluid.",
+    "how_to_use": "Apply as the last morning step. Reapply every 2 hours.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 117,
+    "name": "Relief Sun: Rice + Probiotics SPF50+ PA++++",
+    "brand": "Beauty of Joseon",
+    "category": "sunscreen",
+    "price_myr": 60,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "rice extract",
+      "probiotics"
+    ],
+    "functional_tags": [
+      "sun-protection",
+      "moisturizing"
+    ],
+    "description": "Creamy, comfortable sunscreen with a no white cast finish.",
+    "how_to_use": "Apply as the last morning step. Reapply every 2 hours.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 118,
+    "name": "Aloe Soothing Sun Cream SPF50+ PA+++",
+    "brand": "COSRX",
+    "category": "sunscreen",
+    "price_myr": 50,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "aloe vera"
+    ],
+    "functional_tags": [
+      "humectant",
+      "anti-inflammatory",
+      "sun-protection",
+      "soothing"
+    ],
+    "description": "Soothing sun cream with aloe for comfortable daily protection.",
+    "how_to_use": "Apply as the last morning step.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 119,
+    "name": "Birch Juice Moisturizing Sunscreen SPF50+",
+    "brand": "Round Lab",
+    "category": "sunscreen",
+    "price_myr": 70,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "dark spots",
+      "wrinkles"
+    ],
+    "key_ingredients": [
+      "birch sap",
+      "hyaluronic acid"
+    ],
+    "functional_tags": [
+      "humectant",
+      "sun-protection",
+      "moisturizing"
+    ],
+    "description": "Hydrating sunscreen with birch sap, good for dry skin.",
+    "how_to_use": "Apply as the last morning step.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 120,
+    "name": "Sun SPF50+ Light Gel",
+    "brand": "Cetaphil",
+    "category": "sunscreen",
+    "price_myr": 65,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "combination",
+      "normal"
+    ],
+    "suitable_conditions": [
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "glycerin"
+    ],
+    "functional_tags": [
+      "humectant",
+      "sun-protection",
+      "oil-free"
+    ],
+    "description": "Light gel sunscreen that suits sensitive and oily skin.",
+    "how_to_use": "Apply as the last morning step. Reapply every 2 hours.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 121,
+    "name": "Sun Oil Control Gel-Creme SPF50+",
+    "brand": "Eucerin",
+    "category": "sunscreen",
+    "price_myr": 80,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "pores",
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "licochalcone a"
+    ],
+    "functional_tags": [
+      "anti-inflammatory",
+      "sun-protection",
+      "oil-control"
+    ],
+    "description": "Mattifying sunscreen for oily and acne-prone skin.",
+    "how_to_use": "Apply as the last morning step. Reapply every 2 hours.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 122,
+    "name": "Gentle Skin Cleanser",
+    "brand": "Cetaphil",
+    "category": "cleanser",
+    "price_myr": 40,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "dry",
+      "normal",
+      "combination"
+    ],
+    "suitable_conditions": [],
+    "key_ingredients": [
+      "glycerin",
+      "panthenol"
+    ],
+    "functional_tags": [
+      "humectant",
+      "anti-inflammatory",
+      "gentle-cleansing",
+      "soap-free"
+    ],
+    "description": "Mild, soap-free cleanser for sensitive, dry and normal skin. Cleans without stripping.",
+    "how_to_use": "Massage on damp skin, rinse with water. Use morning and night.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 123,
+    "name": "Pro Oil Control Foam Wash",
+    "brand": "Cetaphil",
+    "category": "cleanser",
+    "price_myr": 40,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "blackheads",
+      "pores"
+    ],
+    "key_ingredients": [
+      "zinc",
+      "niacinamide"
+    ],
+    "functional_tags": [
+      "anti-inflammatory",
+      "brightening",
+      "oil-control",
+      "non-comedogenic"
+    ],
+    "description": "Foam cleanser that removes excess oil and helps keep pores clear.",
+    "how_to_use": "Lather on wet face, rinse well. Use morning and night.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  },
+  {
+    "id": 124,
+    "name": "Pro Oil Control Moisturizer SPF30",
+    "brand": "Cetaphil",
+    "category": "moisturizer",
+    "price_myr": 50,
+    "price_estimated": true,
+    "suitable_skin_types": [
+      "oily",
+      "combination"
+    ],
+    "suitable_conditions": [
+      "acne",
+      "pores",
+      "dark spots"
+    ],
+    "key_ingredients": [
+      "niacinamide",
+      "zinc"
+    ],
+    "functional_tags": [
+      "anti-inflammatory",
+      "brightening",
+      "oil-control",
+      "sun-protection"
+    ],
+    "description": "Light, oil-free moisturiser with SPF30 for oily skin. Mattifying finish.",
+    "how_to_use": "Apply in the morning. Reapply sunscreen if outdoors for long.",
+    "stores": [
+      "watsons",
+      "guardian",
+      "shopee",
+      "lazada"
+    ]
+  }
+]
